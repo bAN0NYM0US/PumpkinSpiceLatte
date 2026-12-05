@@ -7,8 +7,8 @@
 [![PlayStation](https://img.shields.io/badge/PlayStation-Legacy%20Era-003791?style=flat-square&logo=playstation&logoColor=white)](https://www.playstation.com/)
 [![Consoles](https://img.shields.io/badge/Systems-PS1%20%7C%20PS2%20%7C%20PS3%20%7C%20PSP%20%7C%20Vita-1F1F1F?style=flat-square)](#%EF%B8%8F-platform-coverage)
 [![Emulation](https://img.shields.io/badge/Emulation-%26%20Real%20Hardware-D2691E?style=flat-square)](#%EF%B8%8F-emulation--preservation-stack)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@YOUR_CHANNEL)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE_CODE)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@frozennorthproductions)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nW6XkHmd3W)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg?style=flat-square)](http://unlicense.org/)
 
 ---
