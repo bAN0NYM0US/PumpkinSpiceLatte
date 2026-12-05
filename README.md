@@ -1,7 +1,6 @@
-# PumpkinSpiceLatte
-PSL - PlayStationLegacy // PumpkinSpiceLatte
 ![PSL Banner](https://i.imgur.com/yBGsQrn.png)
-# ☕ PumpkinSpiceLatte
+
+# PumpkinSpiceLatte
 
 > **P**lay**S**tation **L**egacy — Guides, tools, emulation, softmods, and preservation notes for PS1, PS2, PS3, PSP, and PS Vita.
 
@@ -14,7 +13,7 @@ PSL - PlayStationLegacy // PumpkinSpiceLatte
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [Platform Coverage](#️-platform-coverage)
@@ -32,13 +31,13 @@ PSL - PlayStationLegacy // PumpkinSpiceLatte
 
 ---
 
-## ✨ Overview
+## Overview
 
 **PumpkinSpiceLatte** (**PSL**) is a centralized knowledge base and toolkit for keeping classic PlayStation hardware and libraries alive. Whether running original consoles on modern displays, loading backups from SD/SSD storage, or configuring cycle-accurate emulators on modern computers, this repository organizes setup guides, file formats, homebrew utilities, and best practices across five PlayStation generations.
 
 ---
 
-## 🕹️ Platform Coverage
+## Platform Coverage
 
 | Console | Release Era | Storage / Media | Primary Focus Areas |
 | :--- | :--- | :--- | :--- |
