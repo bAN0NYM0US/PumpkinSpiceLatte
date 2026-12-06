@@ -1,14 +1,6 @@
+![PS3](Assets/ps3.png)
+
 # 🎮 Sony PlayStation 3 (PS3) — The High Definition Revolution
-
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/PlayStation_3_logo.svg" width="280" alt="PlayStation 3 Logo">
-</p>
-
-<p align="center">
-  **A preservation and reference guide to Sony's third-generation PlayStation console.**
-  <br>
-  History • Hardware • System Firmware • Emulation • macOS • Linux
-</p>
 
 ---
 
