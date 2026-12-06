@@ -1,14 +1,6 @@
-# 🎮 Sony PlayStation 2 (PS2) — The Golden Era of Gaming
+![PS2](Assets/ps2.png)
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/PS2-Versions.png" width="300" alt="PlayStation 2 Console Models">
-</p>
-
-<p align="center">
-  **A preservation and reference guide to Sony's second-generation PlayStation console.**
-  <br>
-  History • Hardware • BIOS • Emulation • macOS • Linux
-</p>
+# 🎮 Sony PlayStation 2
 
 ---
 
