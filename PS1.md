@@ -1,6 +1,6 @@
-![PS1](Assets/ps1.png)
-
 # 🎮 Sony PlayStation
+
+![PS1](Assets/ps1.png)
 
 ---
 
