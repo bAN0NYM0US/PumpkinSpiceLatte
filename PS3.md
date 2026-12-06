@@ -1,6 +1,6 @@
 ![PS3](Assets/ps3.png)
 
-# 🎮 Sony PlayStation 3 (PS3) — The High Definition Revolution
+# 🎮 Sony PlayStation 3
 
 ---
 
