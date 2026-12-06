@@ -1,6 +1,6 @@
-![PSP](Assets/psp.png)
-
 # 🎮 Sony PlayStation Portable
+
+![PSP](Assets/psp.png)
 
 ---
 
