@@ -1,6 +1,6 @@
-![PS2](Assets/ps2.png)
-
 # 🎮 Sony PlayStation 2
+
+![PS2](Assets/ps2.png)
 
 ---
 
