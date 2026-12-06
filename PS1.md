@@ -1,14 +1,8 @@
 # 🎮 Sony PlayStation (PS1) — The Original 3D Era
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/PlayStation_logo.svg" width="220" alt="PlayStation Logo">
-</p>
+\<p align="center">   \<img src="[https://upload.wikimedia.org/wikipedia/commons/9/95/PlayStation_logo.svg](https://upload.wikimedia.org/wikipedia/commons/9/95/PlayStation_logo.svg)" width="220" alt="PlayStation Logo"> \</p>
 
-<p align="center">
-  **A preservation and reference guide to Sony's original PlayStation.**
-  <br>
-  History • Hardware • BIOS • Emulation • macOS • Linux
-</p>
+\<p align="center">   \*\*A preservation and reference guide to Sony's original PlayStation.\*\*   \<br>   History • Hardware • BIOS • Emulation • macOS • Linux \</p>
 
 ---
 
@@ -56,12 +50,12 @@ Under the leadership of Ken Kutaragi, Sony Computer Entertainment developed what
 
 ### Release Timeline
 
-| Region | Release Date |
-|:---|:---|
-| 🇯🇵 Japan | December 3, 1994 |
-| 🇺🇸 North America | September 9, 1995 |
-| 🇪🇺 Europe | September 29, 1995 |
-| 🇦🇺 Australia | November 1995 |
+| Region             | Release Date       |
+| :----------------- | :----------------- |
+| 🇯🇵 Japan         | December 3, 1994   |
+| 🇺🇸 North America | September 9, 1995  |
+| 🇪🇺 Europe        | September 29, 1995 |
+| 🇦🇺 Australia     | November 1995      |
 
 ### Important Milestones
 
@@ -83,38 +77,38 @@ The PlayStation featured custom hardware designed specifically for real-time 3D 
 
 ### Core Hardware
 
-| Component | Specification |
-|:---|:---|
-| Manufacturer | Sony |
-| CPU | MIPS R3000A-compatible RISC processor |
-| CPU Clock Speed | 33.8688 MHz |
-| CPU Architecture | 32-bit |
-| Main RAM | 2 MB |
-| Video RAM (VRAM) | 1 MB |
-| Sound RAM | 512 KB |
-| BIOS ROM | 512 KB |
-| GPU | Custom Sony GPU |
-| CD-ROM Drive | 2x Speed |
-| Audio Channels | 24 |
-| Audio Quality | 16-bit, 44.1 kHz |
-| Storage Media | CD-ROM |
-| Save Storage | 128 KB Memory Card |
+| Component        | Specification                         |
+| :--------------- | :------------------------------------ |
+| Manufacturer     | Sony                                  |
+| CPU              | MIPS R3000A-compatible RISC processor |
+| CPU Clock Speed  | 33.8688 MHz                           |
+| CPU Architecture | 32-bit                                |
+| Main RAM         | 2 MB                                  |
+| Video RAM (VRAM) | 1 MB                                  |
+| Sound RAM        | 512 KB                                |
+| BIOS ROM         | 512 KB                                |
+| GPU              | Custom Sony GPU                       |
+| CD-ROM Drive     | 2x Speed                              |
+| Audio Channels   | 24                                    |
+| Audio Quality    | 16-bit, 44.1 kHz                      |
+| Storage Media    | CD-ROM                                |
+| Save Storage     | 128 KB Memory Card                    |
 
 ### Graphics Capabilities
 
 The PlayStation was designed around real-time polygon rendering rather than relying exclusively on pre-rendered graphics.
 
-| Graphics Feature | Specification |
-|:---|:---|
-| Maximum Polygon Rate | Approximately 360,000 flat-shaded polygons/sec |
-| Textured Polygon Rate | Approximately 180,000 polygons/sec |
-| Maximum Resolution | Up to 640 × 480 |
-| Typical NTSC Resolution | 320 × 240 |
-| Typical PAL Resolution | 320 × 256 |
-| Color Depth | 15-bit and 24-bit |
-| Texture Mapping | Supported |
-| Gouraud Shading | Supported |
-| Transparency Effects | Supported |
+| Graphics Feature        | Specification                                  |
+| :---------------------- | :--------------------------------------------- |
+| Maximum Polygon Rate    | Approximately 360,000 flat-shaded polygons/sec |
+| Textured Polygon Rate   | Approximately 180,000 polygons/sec             |
+| Maximum Resolution      | Up to 640 × 480                                |
+| Typical NTSC Resolution | 320 × 240                                      |
+| Typical PAL Resolution  | 320 × 256                                      |
+| Color Depth             | 15-bit and 24-bit                              |
+| Texture Mapping         | Supported                                      |
+| Gouraud Shading         | Supported                                      |
+| Transparency Effects    | Supported                                      |
 
 *Polygon performance figures are theoretical or manufacturer-quoted figures and vary considerably depending on rendering features and game workloads.*
 
@@ -139,11 +133,11 @@ The PlayStation was released in several different regions, each with its own vid
 
 The three primary regions were:
 
-| Region | Identifier | Video Standard |
-|:---|:---|:---|
-| Japan | NTSC-J | NTSC |
-| North America | NTSC-U/C | NTSC |
-| Europe / Australia | PAL | PAL |
+| Region             | Identifier | Video Standard |
+| :----------------- | :--------- | :------------- |
+| Japan              | NTSC-J     | NTSC           |
+| North America      | NTSC-U/C   | NTSC           |
+| Europe / Australia | PAL        | PAL            |
 
 ### NTSC-J — Japan
 
@@ -185,12 +179,12 @@ Characteristics:
 
 One of the most noticeable differences between NTSC and PAL versions of PlayStation games is their refresh rate.
 
-| Feature | NTSC | PAL |
-|:---|:---|:---|
-| Refresh Rate | ~59.94 Hz | 50 Hz |
-| Typical Progressive Resolution | 240 lines | 288 lines |
-| Gameplay Speed | Often designed around 60 Hz | Often designed around 50 Hz |
-| Compatibility | Region-specific | Region-specific |
+| Feature                        | NTSC                        | PAL                         |
+| :----------------------------- | :-------------------------- | :-------------------------- |
+| Refresh Rate                   | \~59.94 Hz                  | 50 Hz                       |
+| Typical Progressive Resolution | 240 lines                   | 288 lines                   |
+| Gameplay Speed                 | Often designed around 60 Hz | Often designed around 50 Hz |
+| Compatibility                  | Region-specific             | Region-specific             |
 
 Some PAL games were optimized properly for 50 Hz, while others simply ran more slowly than their NTSC counterparts.
 
@@ -218,18 +212,18 @@ The most commonly recommended BIOS family for modern PlayStation emulation is th
 
 These three files cover the primary PlayStation regions.
 
-| BIOS Filename | Console Model | Region | BIOS Version |
-|:---|:---|:---|:---|
-| `scph5500.bin` | SCPH-5500 | Japan (NTSC-J) | 3.0 |
-| `scph5501.bin` | SCPH-5501 | North America (NTSC-U/C) | 3.0 |
-| `scph5502.bin` | SCPH-5502 | Europe (PAL) | 3.0 |
+| BIOS Filename  | Console Model | Region                   | BIOS Version |
+| :------------- | :------------ | :----------------------- | :----------- |
+| `scph5500.bin` | SCPH-5500     | Japan (NTSC-J)           | 3.0          |
+| `scph5501.bin` | SCPH-5501     | North America (NTSC-U/C) | 3.0          |
+| `scph5502.bin` | SCPH-5502     | Europe (PAL)             | 3.0          |
 
 ### BIOS MD5 Checksums
 
 Use these checksums to verify the integrity of your BIOS dumps.
 
-| BIOS | MD5 Checksum |
-|:---|:---|
+| BIOS           | MD5 Checksum                       |
+| :------------- | :--------------------------------- |
 | `scph5500.bin` | `8dd7d5296a650fac7319bce665a6a53c` |
 | `scph5501.bin` | `490f666e1afb15b7362b406ed1cea246` |
 | `scph5502.bin` | `32736f17079d0b2b7024407c39bd3050` |
@@ -242,18 +236,18 @@ Throughout the PlayStation's lifespan, Sony released numerous hardware revisions
 
 Here are some of the other commonly encountered BIOS files.
 
-| BIOS Filename | Console | Region | Description |
-|:---|:---|:---|:---|
-| `scph1000.bin` | SCPH-1000 | Japan | Original launch BIOS, version 1.0 |
-| `scph1001.bin` | SCPH-1001 | North America | Early North American BIOS |
-| `scph1002.bin` | SCPH-1002 | Europe | Early European BIOS |
-| `scph5000.bin` | SCPH-5000 | Japan | Later Japanese revision |
-| `scph7000.bin` | SCPH-7000 | Japan | Version 4.0 |
-| `scph7001.bin` | SCPH-7001 | North America | Version 4.1 |
-| `scph7002.bin` | SCPH-7002 | Europe | Version 4.1 |
-| `scph7501.bin` | SCPH-7501 | North America | Later hardware revision |
-| `scph7502.bin` | SCPH-7502 | Europe | Later hardware revision |
-| `scph101.bin` | SCPH-101 (PSone) | North America | PSone BIOS, version 4.5 |
+| BIOS Filename  | Console          | Region        | Description                       |
+| :------------- | :--------------- | :------------ | :-------------------------------- |
+| `scph1000.bin` | SCPH-1000        | Japan         | Original launch BIOS, version 1.0 |
+| `scph1001.bin` | SCPH-1001        | North America | Early North American BIOS         |
+| `scph1002.bin` | SCPH-1002        | Europe        | Early European BIOS               |
+| `scph5000.bin` | SCPH-5000        | Japan         | Later Japanese revision           |
+| `scph7000.bin` | SCPH-7000        | Japan         | Version 4.0                       |
+| `scph7001.bin` | SCPH-7001        | North America | Version 4.1                       |
+| `scph7002.bin` | SCPH-7002        | Europe        | Version 4.1                       |
+| `scph7501.bin` | SCPH-7501        | North America | Later hardware revision           |
+| `scph7502.bin` | SCPH-7502        | Europe        | Later hardware revision           |
+| `scph101.bin`  | SCPH-101 (PSone) | North America | PSone BIOS, version 4.5           |
 
 These revisions are useful for testing compatibility with particular games and reproducing the behavior of different console models.
 
@@ -283,11 +277,11 @@ Why use all three?
 
 There are also alternative firmware implementations worth knowing about.
 
-| BIOS | Description |
-|:---|:---|
-| OpenBIOS | Open-source PlayStation BIOS implementation developed as part of PCSX-Redux |
-| psxonpsp660.bin | PlayStation firmware derived from the PSP's POPS emulator |
-| PS3-derived PS1 BIOS | Firmware extracted from PlayStation 3 system software |
+| BIOS                 | Description                                                                 |
+| :------------------- | :-------------------------------------------------------------------------- |
+| OpenBIOS             | Open-source PlayStation BIOS implementation developed as part of PCSX-Redux |
+| psxonpsp660.bin      | PlayStation firmware derived from the PSP's POPS emulator                   |
+| PS3-derived PS1 BIOS | Firmware extracted from PlayStation 3 system software                       |
 
 These are not interchangeable with every original PlayStation BIOS.
 
@@ -309,12 +303,12 @@ The options below include standalone applications, command-line emulators, and R
 
 ### 1. DuckStation
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/stenzek/duckstation/master/data/resources/images/duckstation-logo.png" width="180" alt="DuckStation">
-</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/stenzek/duckstation/master/data/resources/images/duckstation-logo.png](https://raw.githubusercontent.com/stenzek/duckstation/master/data/resources/images/duckstation-logo.png)" width="180" alt="DuckStation">
+\</p>
 
-**Website:** https://www.duckstation.org/  
-**GitHub:** https://github.com/stenzek/duckstation
+**Website:** [https://www.duckstation.org/](https://www.duckstation.org/)
+**GitHub:** [https://github.com/stenzek/duckstation](https://github.com/stenzek/duckstation)
 
 DuckStation is one of the best modern PlayStation emulators available.
 
@@ -323,6 +317,7 @@ It focuses on accuracy, performance, compatibility, and graphical enhancements w
 It is particularly well suited for users who want an authentic PlayStation experience with optional modern improvements.
 
 **Features:**
+
 - Hardware and software rendering.
 - Vulkan, OpenGL, and Metal rendering support.
 - Internal resolution upscaling.
@@ -337,6 +332,7 @@ It is particularly well suited for users who want an authentic PlayStation exper
 - Controller customization.
 
 **Pros:**
+
 - Excellent compatibility.
 - Very easy to configure.
 - Outstanding graphical enhancements.
@@ -346,6 +342,7 @@ It is particularly well suited for users who want an authentic PlayStation exper
 - Actively maintained.
 
 **Cons:**
+
 - Some graphical enhancements can introduce compatibility issues.
 - Requires original BIOS firmware for the recommended authentic setup.
 - More demanding than accuracy-focused software emulation when using higher rendering resolutions.
@@ -356,8 +353,8 @@ It is particularly well suited for users who want an authentic PlayStation exper
 
 ### 2. RetroArch
 
-**Website:** https://www.retroarch.com/  
-**GitHub:** https://github.com/libretro/RetroArch
+**Website:** [https://www.retroarch.com/](https://www.retroarch.com/)
+**GitHub:** [https://github.com/libretro/RetroArch](https://github.com/libretro/RetroArch)
 
 RetroArch is a multi-system emulation frontend that supports numerous consoles through downloadable emulator cores.
 
@@ -372,6 +369,7 @@ Beetle PSX is based on Mednafen's PlayStation emulation core.
 It focuses on accuracy and reproducing original hardware behavior.
 
 **Features:**
+
 - High-accuracy software rendering.
 - Original BIOS support.
 - Internal resolution enhancements.
@@ -380,12 +378,14 @@ It focuses on accuracy and reproducing original hardware behavior.
 - Controller customization.
 
 **Pros:**
+
 - Excellent emulation accuracy.
 - Strong compatibility.
 - Great for preservation and authentic gameplay.
 - Available on macOS and Linux through RetroArch.
 
 **Cons:**
+
 - No dedicated standalone interface.
 - Configuration can be confusing for beginners.
 - Software rendering can be more demanding when using enhancements.
@@ -397,6 +397,7 @@ Beetle PSX HW is the hardware-rendered version of Beetle PSX.
 It offers additional graphical enhancements while retaining the underlying Mednafen-based emulation.
 
 **Features:**
+
 - Vulkan and OpenGL rendering.
 - Internal resolution scaling.
 - Texture filtering.
@@ -405,12 +406,14 @@ It offers additional graphical enhancements while retaining the underlying Medna
 - Hardware-accelerated rendering.
 
 **Pros:**
+
 - Excellent graphical customization.
 - Hardware acceleration.
 - Good compatibility.
 - Suitable for higher-resolution rendering.
 
 **Cons:**
+
 - Some rendering options can introduce graphical glitches.
 - Vulkan is generally preferable to OpenGL for its hardware renderer.
 - More configuration options to understand.
@@ -422,6 +425,7 @@ SwanStation is another PlayStation emulator core available through RetroArch.
 It is derived from DuckStation and brings many of its accuracy and enhancement features into the RetroArch environment.
 
 **Pros:**
+
 - DuckStation-derived emulation.
 - Hardware rendering options.
 - Resolution scaling.
@@ -429,6 +433,7 @@ It is derived from DuckStation and brings many of its accuracy and enhancement f
 - RetroArch integration.
 
 **Cons:**
+
 - Not a standalone application.
 - Core updates and availability depend on the RetroArch build and distribution.
 - Some DuckStation frontend features are not available.
@@ -439,8 +444,8 @@ It is derived from DuckStation and brings many of its accuracy and enhancement f
 
 ### 3. Mednafen
 
-**Website:** https://mednafen.github.io/  
-**Documentation:** https://mednafen.github.io/documentation/psx.html
+**Website:** [https://mednafen.github.io/](https://mednafen.github.io/)
+**Documentation:** [https://mednafen.github.io/documentation/psx.html](https://mednafen.github.io/documentation/psx.html)
 
 Mednafen is a multi-system emulator with a particularly respected PlayStation emulation module.
 
@@ -449,6 +454,7 @@ Unlike DuckStation, Mednafen is primarily a command-line application rather than
 It is particularly interesting for users who prioritize accuracy over graphical enhancements.
 
 **Features:**
+
 - High-accuracy PlayStation emulation.
 - Software-based rendering.
 - Original BIOS support.
@@ -458,6 +464,7 @@ It is particularly interesting for users who prioritize accuracy over graphical 
 - Multiple system emulation.
 
 **Pros:**
+
 - Excellent accuracy.
 - Strong compatibility.
 - Well-documented configuration.
@@ -465,6 +472,7 @@ It is particularly interesting for users who prioritize accuracy over graphical 
 - Available for macOS and Linux through native builds or source compilation.
 
 **Cons:**
+
 - Command-line interface.
 - No built-in graphical game library.
 - More complicated initial setup.
@@ -478,8 +486,8 @@ It is particularly interesting for users who prioritize accuracy over graphical 
 
 ### 4. PCSX-Redux
 
-**GitHub:** https://github.com/grumpycoders/pcsx-redux  
-**Documentation:** https://pcsx-redux.consoledev.net/
+**GitHub:** [https://github.com/grumpycoders/pcsx-redux](https://github.com/grumpycoders/pcsx-redux)
+**Documentation:** [https://pcsx-redux.consoledev.net/](https://pcsx-redux.consoledev.net/)
 
 PCSX-Redux is a PlayStation emulator and development environment built around the original PCSX project.
 
@@ -488,6 +496,7 @@ Unlike the other emulators listed here, PCSX-Redux places a significant emphasis
 It is particularly useful for people interested in understanding how PlayStation software works internally.
 
 **Features:**
+
 - PlayStation game emulation.
 - Integrated debugging tools.
 - MIPS processor development tools.
@@ -498,6 +507,7 @@ It is particularly useful for people interested in understanding how PlayStation
 - Reverse engineering tools.
 
 **Pros:**
+
 - Excellent development and debugging capabilities.
 - Open-source project.
 - Useful for homebrew developers.
@@ -505,6 +515,7 @@ It is particularly useful for people interested in understanding how PlayStation
 - Native macOS and Linux builds are available.
 
 **Cons:**
+
 - More developer-oriented than consumer-oriented.
 - Less beginner-friendly.
 - Smaller emphasis on graphical enhancements.
@@ -519,26 +530,26 @@ It is particularly useful for people interested in understanding how PlayStation
 
 Here's a quick comparison of the available options.
 
-| Emulator | macOS | Linux | Type | Best For |
-|:---|:---:|:---:|:---|:---|
-| DuckStation | ✅ | ✅ | Standalone | Everyday gaming |
-| RetroArch | ✅ | ✅ | Frontend | Multi-system emulation |
-| Beetle PSX | ✅ | ✅ | RetroArch Core | Accuracy |
-| Beetle PSX HW | ✅ | ✅ | RetroArch Core | Enhanced graphics |
-| SwanStation | ✅ | ✅ | RetroArch Core | DuckStation-style emulation |
-| Mednafen | ✅ | ✅ | Standalone / CLI | Accuracy and preservation |
-| PCSX-Redux | ✅ | ✅ | Standalone | Development and research |
+| Emulator      | macOS | Linux | Type             | Best For                    |
+| :------------ | :---: | :---: | :--------------- | :-------------------------- |
+| DuckStation   |   ✅   |   ✅   | Standalone       | Everyday gaming             |
+| RetroArch     |   ✅   |   ✅   | Frontend         | Multi-system emulation      |
+| Beetle PSX    |   ✅   |   ✅   | RetroArch Core   | Accuracy                    |
+| Beetle PSX HW |   ✅   |   ✅   | RetroArch Core   | Enhanced graphics           |
+| SwanStation   |   ✅   |   ✅   | RetroArch Core   | DuckStation-style emulation |
+| Mednafen      |   ✅   |   ✅   | Standalone / CLI | Accuracy and preservation   |
+| PCSX-Redux    |   ✅   |   ✅   | Standalone       | Development and research    |
 
 ### Which Emulator Should You Use?
 
-| Priority | Recommendation |
-|:---|:---|
-| Best Overall | DuckStation |
-| Best Accuracy | Beetle PSX |
-| Best Enhanced Graphics | DuckStation / Beetle PSX HW |
-| Best All-in-One Frontend | RetroArch |
-| Best Command-Line Emulator | Mednafen |
-| Best Development Environment | PCSX-Redux |
+| Priority                     | Recommendation              |
+| :--------------------------- | :-------------------------- |
+| Best Overall                 | DuckStation                 |
+| Best Accuracy                | Beetle PSX                  |
+| Best Enhanced Graphics       | DuckStation / Beetle PSX HW |
+| Best All-in-One Frontend     | RetroArch                   |
+| Best Command-Line Emulator   | Mednafen                    |
+| Best Development Environment | PCSX-Redux                  |
 
 ### My Recommendations
 
@@ -566,13 +577,13 @@ PlayStation games were distributed primarily on CD-ROM.
 
 When preserving or preparing games for emulation, choosing the correct disc image format is important.
 
-| Format | Description | Recommendation |
-|:---|:---|:---|
-| BIN/CUE | Raw CD data with a separate track descriptor | Excellent |
-| CHD | Compressed disc image format | Excellent |
-| PBP | PlayStation-compatible packaged disc format | Good |
-| ISO | Single-track disc image | Limited for PS1 |
-| CCD/IMG/SUB | CloneCD disc image format | Good |
+| Format      | Description                                  | Recommendation  |
+| :---------- | :------------------------------------------- | :-------------- |
+| BIN/CUE     | Raw CD data with a separate track descriptor | Excellent       |
+| CHD         | Compressed disc image format                 | Excellent       |
+| PBP         | PlayStation-compatible packaged disc format  | Good            |
+| ISO         | Single-track disc image                      | Limited for PS1 |
+| CCD/IMG/SUB | CloneCD disc image format                    | Good            |
 
 ### Recommended Format: CHD
 
@@ -588,4 +599,49 @@ Advantages include:
 
 For games with multiple tracks, particularly those containing CD audio, BIN/CUE or CHD is preferable to a basic ISO image.
 
-**Recommended approach:** Keep original disc dumps
+**Recommended approach:** Keep original disc dumps archived in their original format and use CHD for your everyday emulation library.
+
+---
+
+## 🔗 Useful Resources
+
+### Official Projects
+
+| Resource                                                                           | Description                            |
+| :--------------------------------------------------------------------------------- | :------------------------------------- |
+| [Sony PlayStation History](https://www.playstation.com/en-us/playstation-history/) | Official PlayStation history           |
+| [DuckStation](https://www.duckstation.org/)                                        | Standalone PlayStation emulator        |
+| [DuckStation GitHub](https://github.com/stenzek/duckstation)                       | Source code and releases               |
+| [RetroArch](https://www.retroarch.com/)                                            | Multi-system emulation frontend        |
+| [Libretro](https://www.libretro.com/)                                              | RetroArch core ecosystem               |
+| [Mednafen](https://mednafen.github.io/)                                            | Accuracy-focused multi-system emulator |
+| [PCSX-Redux](https://github.com/grumpycoders/pcsx-redux)                           | PlayStation development and emulation  |
+
+### Technical Documentation
+
+| Resource                                                                                           | Description                                  |
+| :------------------------------------------------------------------------------------------------- | :------------------------------------------- |
+| [Mednafen PSX Documentation](https://mednafen.github.io/documentation/psx.html)                    | PlayStation BIOS and emulation documentation |
+| [DuckStation BIOS Reference](https://github.com/stenzek/duckstation/blob/master/src/core/bios.cpp) | BIOS revision identification                 |
+| [PCSX-Redux Documentation](https://pcsx-redux.consoledev.net/)                                     | PlayStation development and debugging        |
+| [CHD Documentation](https://docs.mamedev.org/tools/chdman.html)                                    | Compressed disc image format                 |
+
+---
+
+## ❤️ Preservation Matters
+
+The original PlayStation represents an important chapter in video game history.
+
+From its revolutionary use of CD-ROM technology to its extensive library of influential games, the console helped shape the future of gaming.
+
+Preserving its hardware documentation, firmware history, game formats, and emulation compatibility ensures that these experiences remain accessible for future generations.
+
+**Long live the original PlayStation.** 🎮
+
+---
+
+\<p align="center">
+&#x20; \<i>Dedicated to the preservation of the original Sony PlayStation.\</i>
+&#x20; \<br>\<br>
+&#x20; \*\*1994 – 2006\*\*
+\</p>
