@@ -1,14 +1,6 @@
-# 🎮 Sony PlayStation Vita (PS Vita) — The Next Generation of Handheld Gaming
+# 🎮 Sony PlayStation Vita
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayStation-Vita-1101-FL.jpg" width="350" alt="Sony PlayStation Vita">
-</p>
-
-<p align="center">
-  **A preservation and reference guide to Sony's second-generation PlayStation handheld console.**
-  <br>
-  History • Hardware • Models • Regions • Firmware • Emulation • macOS • Linux
-</p>
+![PSV](Assets/psv.png)
 
 ---
 
