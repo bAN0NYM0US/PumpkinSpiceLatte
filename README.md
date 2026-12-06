@@ -1,4 +1,4 @@
-![PSL Banner](https://i.imgur.com/yBGsQrn.png)
+![PSL Banner](Assets/banner.png)
 
 # PumpkinSpiceLatte
 
@@ -17,15 +17,11 @@
 
 - [Overview](#-overview)
 - [Platform Coverage](#️-platform-coverage)
-  - [PlayStation 1 (PSX / PSone)](#playstation-1-psx--psone)
-  - [PlayStation 2 (PS2)](#playstation-2-ps2)
-  - [PlayStation 3 (PS3)](#playstation-3-ps3)
-  - [PlayStation Portable (PSP)](#playstation-portable-psp)
-  - [PlayStation Vita (PS Vita / PSTV)](#playstation-vita-ps-vita--pstv)
-- [Emulation & Preservation Stack](#️-emulation--preservation-stack)
-- [Hardware Mods & Video Output](#-hardware-mods--video-output)
-- [Save Management & Networking](#-save-management--networking)
-- [Repository Structure](#-repository-structure)
+  - [PlayStation 1](PS1.md)
+  - [PlayStation 2](PS2.md)
+  - [PlayStation 3](PS3.md)
+  - [PlayStation Portable](PSP.md)
+  - [PlayStation Vita](PSV.md)
 - [Roadmap](#-roadmap)
 - [Legal & Disclaimer](#️-legal--disclaimer)
 
