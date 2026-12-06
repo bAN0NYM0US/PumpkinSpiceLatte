@@ -1,8 +1,6 @@
-# 🎮 Sony PlayStation (PS1) — The Original 3D Era
+![PS1](Assets/ps1.png)
 
-\<p align="center">   \<img src="[https://upload.wikimedia.org/wikipedia/commons/9/95/PlayStation_logo.svg](https://upload.wikimedia.org/wikipedia/commons/9/95/PlayStation_logo.svg)" width="220" alt="PlayStation Logo"> \</p>
-
-\<p align="center">   \*\*A preservation and reference guide to Sony's original PlayStation.\*\*   \<br>   History • Hardware • BIOS • Emulation • macOS • Linux \</p>
+# 🎮 Sony PlayStation
 
 ---
 
