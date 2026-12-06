@@ -1,14 +1,6 @@
-# 🎮 Sony PlayStation Portable (PSP) — Gaming Without Limits
+![PSP](Assets/psp.png)
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/46/PSP-1000.jpg" width="300" alt="Sony PlayStation Portable">
-</p>
-
-<p align="center">
-  **A preservation and reference guide to Sony's first PlayStation handheld console.**
-  <br>
-  History • Hardware • Models • Regions • Firmware • Emulation • macOS • Linux
-</p>
+# 🎮 Sony PlayStation Portable
 
 ---
 
