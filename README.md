@@ -11,6 +11,8 @@
 [![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/nW6XkHmd3W)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg?style=flat-square)](http://unlicense.org/)
 
+[Project page](https://bAN0NYM0US.github.io/PumpkinSpiceLatte/) · [Wiki](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki)
+
 ---
 
 ## Table of Contents
