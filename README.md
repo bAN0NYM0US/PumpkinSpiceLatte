@@ -35,6 +35,16 @@
 
 ---
 
+## Short guides & all-in-one release
+
+Each console has a **short guide** in this repo — release date, OS/BIOS firmware versions, RetroArch setup with the exact files you need and core pros/cons (PS1/PS2/PSP), plus full custom‑firmware install guides for PS3 and PS Vita and which hardware revisions to buy:
+
+- [PS1 short guide](PS1.md) · [PS2 short guide](PS2.md) · [PS3 short guide + CFW guide](PS3.md) · [PSP short guide](PSP.md) · [PS Vita short guide + CFW guide](PSV.md)
+- Wiki quick reference: https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki
+- **All‑in‑one release:** [`all-in-one-v1`](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/releases/tag/all-in-one-v1) — per‑console file checklists for emulators + custom firmware (RetroArch cores, BIOS/firmware you dump/download from your own hardware or Sony, CFW tools) with links to every official tool repo. BIOS and Sony firmware files are **not** bundled (copyrighted) — each checklist tells you exactly what to dump/download and where.
+
+---
+
 ## Platform Coverage
 
 | Console | Release Era | Storage / Media | Primary Focus Areas |
