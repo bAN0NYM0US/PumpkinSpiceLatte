@@ -6,7 +6,7 @@
 <title>PumpkinSpiceLatte — PlayStation Legacy</title>
 <meta name="description" content="PumpkinSpiceLatte (PSL) — guides, tools, emulation, softmods, and preservation notes for PS1, PS2, PS3, PSP, and PS Vita.">
 <link rel="icon" href="assets/ps3.jpg">
-<link rel="stylesheet" href="style.css?v=2-minimal-jp">
+<link rel="stylesheet" href="style.css?v=3-short-guides">
 </head>
 <body>
 
@@ -50,9 +50,9 @@
 <section id="platforms" class="container">
   <p class="label"><span>02</span> Platforms</p>
   <h2>Five generations</h2>
-  <p class="lede">Each console is documented the same way: history, hardware, firmware
-  explained, emulators compared, formats, and preservation. The wiki is the quick
-  reference; the repo guide is the deep dive.</p>
+  <p class="lede">Short guides only: when it came out, its OS/BIOS versions, RetroArch
+  setup with the exact files you need, and — for PS3 and PS Vita — a custom‑firmware
+  install guide and which hardware revisions to buy.</p>
 
   <div class="rows">
     <article class="row">
@@ -60,9 +60,8 @@
       <img src="assets/ps1.jpg" alt="PlayStation (PS1) artwork">
       <div class="row-text">
         <h3>PlayStation <span class="jp">プレイステーション</span></h3>
-        <p class="meta">1994 · CD-ROM / Memory Card · PSX / PSone</p>
-        <p>ODEs and flashcarts (xStation, PSIO, MemCard PRO), Unirom softmod,
-        CHD disc compression. Best emulator: DuckStation.</p>
+        <p class="meta">1994 · CD-ROM · BIOS chip (SCPH‑550x) · RetroArch: Beetle PSX/HW</p>
+        <p>CHD discs you own + your dumped BIOS. Beetle PSX = accuracy, HW = enhanced graphics, SwanStation = easy. Standalone: DuckStation.</p>
       </div>
       <p class="row-links">
         <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS1.md">Guide ↗</a>
@@ -75,9 +74,8 @@
       <img src="assets/ps2.jpg" alt="PlayStation 2 artwork">
       <div class="row-text">
         <h3>PlayStation 2 <span class="jp">プレイステーション2</span></h3>
-        <p class="meta">2000 · DVD / CD / HDD</p>
-        <p>FreeMcBoot and OPL loading from HDD/SSD, SMB, or MX4SIO SD.
-        Display output via component, RGB SCART, and scalers. Emulators: PCSX2, RetroArch, Play!.</p>
+        <p class="meta">2000 · DVD/HDD · BIOS chip per revision · RetroArch: PCSX2 core</p>
+        <p>Your ISO + dumped BIOS. PCSX2 is the only PS2 core — standalone PCSX2 for maximum settings. Real hardware: FreeMcBoot + OPL.</p>
       </div>
       <p class="row-links">
         <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS2.md">Guide ↗</a>
@@ -90,9 +88,8 @@
       <img src="assets/ps3.jpg" alt="PlayStation 3 artwork">
       <div class="row-text">
         <h3>PlayStation 3 <span class="jp">プレイステーション3</span></h3>
-        <p class="meta">2006 · Blu-ray / SATA</p>
-        <p>CFW (Evilnat) vs. PS3HEN by model, webMAN MOD, fan curves, and thermal
-        maintenance. Best emulator: RPCS3.</p>
+        <p class="meta">2006 · Blu-ray · Firmware PUP (4.8x–4.9x) · Emulator: RPCS3</p>
+        <p>Buy: CECH‑25xx Slim (best CFW pick) or CECHA/B Fat for PS2 BC. Full Evilnat CFW / PS3HEN install guide + webMAN MOD in the short guide.</p>
       </div>
       <p class="row-links">
         <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS3.md">Guide ↗</a>
@@ -105,9 +102,8 @@
       <img src="assets/psp.jpg" alt="PlayStation Portable artwork">
       <div class="row-text">
         <h3>PlayStation Portable <span class="jp">PSP</span></h3>
-        <p class="meta">2004 · UMD / Memory Stick</p>
-        <p>ARK-4 / PRO custom firmware, microSD adapters for Memory Stick PRO Duo,
-        UMD dumping and managed libraries. Best emulator: PPSSPP.</p>
+        <p class="meta">2004 · UMD · Firmware final 6.61 · RetroArch: PPSSPP core</p>
+        <p>No BIOS needed — ISO/CSO you own just works. Standalone PPSSPP for best settings. Real hardware: ARK‑4 CFW on 6.61.</p>
       </div>
       <p class="row-links">
         <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSP.md">Guide ↗</a>
@@ -120,9 +116,8 @@
       <img src="assets/psv.jpg" alt="PlayStation Vita artwork">
       <div class="row-text">
         <h3>PlayStation Vita <span class="jp">PS Vita</span></h3>
-        <p class="meta">2011 · Vita Card / Proprietary</p>
-        <p>HENkaku / Ensō homebrew, SD2Vita storage, Adrenaline for native PSP/PS1.
-        Best emulator: Vita3K.</p>
+        <p class="meta">2011 · Vita Card · Firmware final 3.74 · Emulator: Vita3K</p>
+        <p>Buy: PCH‑1000 for OLED, PCH‑2000 for slim/USB. Full HENkaku/Enso install guide (VitaShell, SD2Vita, PKGj) in the short guide.</p>
       </div>
       <p class="row-links">
         <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSV.md">Guide ↗</a>
@@ -130,6 +125,11 @@
       </p>
     </article>
   </div>
+  <p class="note">Everything in one place: the
+  <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/releases/tag/all-in-one-v1">all‑in‑one release</a>
+  lists the exact files needed per console (RetroArch cores, BIOS/firmware to dump or download
+  from Sony, CFW tools) with links to every official tool repo. BIOS/Sony firmware files aren't
+  bundled — they're copyrighted; the checklists tell you what to dump and where to get the rest.</p>
 </section>
 
 <section id="preservation" class="container">
