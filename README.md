@@ -63,4 +63,24 @@
 - **PS1 & PS2 Backward Compatibility:** Hardware EE+GS (`CECHA`/`CECHB`), partial hardware (`CECHC`/`CECHE`), and `ps2_netemu` software config files.
 
 ### PlayStation Portable (PSP)
-- **Custom Firmware:** Permanent cIPL / Infinity setups with ARK-4 or PRO-C2 across PSP-1000, 2000, 3
+- **Custom Firmware:** Permanent cIPL / Infinity setups with ARK-4 or PRO-C2 across PSP-1000, 2000, and 3000 models.
+- **Storage:** Memory Stick PRO Duo microSD adapters replacing proprietary media.
+- **Workflows:** UMD dumping and managed ISO/CSO/CHD libraries.
+
+### PlayStation Vita (PSV)
+- **Homebrew:** HENkaku / Ensō custom firmware, VitaShell, and PKGj.
+- **Storage:** SD2Vita microSD conversion in place of proprietary memory cards.
+- **Backward Compatibility:** Adrenaline for native PSP/PS1 emulation on-device.
+
+---
+
+## Roadmap
+
+The per-console guides (`PS1.md`, `PS2.md`, `PS3.md`, `PSP.md`, `PSV.md`) are the living documents — history, hardware, BIOS/firmware explained, emulator comparisons, disc formats, and preservation notes are expanded there first, with the [wiki](https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki) as the quick reference and summary of each guide.
+
+---
+
+## Legal & Disclaimer
+
+PumpkinSpiceLatte documents preservation of media you own — dumping, verifying, and organizing your own legally-owned discs and cards, and configuring the hardware and emulators to use them. It is an independent documentation project and is not affiliated with Sony Interactive Entertainment; PlayStation is a trademark of Sony. Respect applicable law in your jurisdiction.
+
