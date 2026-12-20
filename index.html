@@ -6,183 +6,185 @@
 <title>PumpkinSpiceLatte — PlayStation Legacy</title>
 <meta name="description" content="PumpkinSpiceLatte (PSL) — guides, tools, emulation, softmods, and preservation notes for PS1, PS2, PS3, PSP, and PS Vita.">
 <link rel="icon" href="assets/ps3.jpg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2-minimal-jp">
 </head>
 <body>
 
 <header class="nav">
-  <a class="brand" href="./">🎃 PumpkinSpiceLatte</a>
+  <a class="brand" href="./">PumpkinSpiceLatte<span class="dot" aria-hidden="true"></span></a>
   <nav>
     <a href="#platforms">Platforms</a>
-    <a href="#stack">Emulation &amp; Preservation</a>
+    <a href="#preservation">Preservation</a>
     <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki">Wiki</a>
     <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte">GitHub</a>
   </nav>
 </header>
 
 <section class="hero">
+  <p class="vtext" aria-hidden="true">プレイステーション・レガシー</p>
   <div class="container hero-inner">
     <img class="banner" src="assets/banner.jpg" alt="PumpkinSpiceLatte banner">
-    <p class="kicker">PS1 · PS2 · PS3 · PSP · PS Vita</p>
-    <h1>Pumpkin<span>SpiceLatte</span></h1>
-    <p class="tagline"><strong>P</strong>lay<strong>S</strong>tation <strong>L</strong>egacy —
-    guides, tools, emulation, softmods, and preservation notes for five generations
-    of PlayStation.</p>
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="#platforms">Pick your console ↓</a>
-      <a class="btn" href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki">Read the wiki</a>
-    </div>
-    <p class="badges" aria-label="PumpkinSpiceLatte badges">
-      <span class="pill pill-ps">PlayStation · Legacy Era</span>
-      <span class="pill pill-dark">PS1 | PS2 | PS3 | PSP | Vita</span>
-      <span class="pill pill-pumpkin">Emulation &amp; Real Hardware</span>
+    <p class="kicker">パンプキンスパイスラテ</p>
+    <h1>Pumpkin Spice Latte</h1>
+    <p class="systems" aria-label="Covered systems">PS1　—　PS2　—　PS3　—　PSP　—　PS Vita</p>
+    <p class="tagline">PlayStation Legacy — guides, tools, emulation, softmods,
+    and preservation notes for five generations of PlayStation.</p>
+    <p class="hero-links">
+      <a href="#platforms">Explore the platforms ↓</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki">Wiki ↗</a>
     </p>
   </div>
 </section>
 
 <main>
 <section id="overview" class="container">
-  <h2>Overview</h2>
-  <p class="lede"><strong>PumpkinSpiceLatte</strong> (<strong>PSL</strong>) is a centralized
-  knowledge base and toolkit for keeping classic PlayStation hardware and libraries alive.
-  Whether running original consoles on modern displays, loading backups from SD/SSD storage,
-  or configuring cycle-accurate emulators on modern computers, this repository organizes
-  setup guides, file formats, homebrew utilities, and best practices across five PlayStation
-  generations.</p>
+  <p class="label"><span>01</span> Overview</p>
+  <h2>Keeping classic PlayStation alive</h2>
+  <p class="lede"><strong>PumpkinSpiceLatte</strong> is a centralized knowledge base and
+  toolkit for classic PlayStation hardware and libraries — original consoles on modern
+  displays, backups loaded from SD/SSD storage, and emulators configured on modern
+  computers, across five generations.</p>
 </section>
 
 <section id="platforms" class="container">
-  <h2>Platform coverage</h2>
-  <p class="lede">Every console gets the same treatment: history, hardware, firmware/BIOS
-  explained, emulators compared, disc formats, and preservation notes — the full guide
-  lives in the repo, the wiki page is the quick reference.</p>
+  <p class="label"><span>02</span> Platforms</p>
+  <h2>Five generations</h2>
+  <p class="lede">Each console is documented the same way: history, hardware, firmware
+  explained, emulators compared, formats, and preservation. The wiki is the quick
+  reference; the repo guide is the deep dive.</p>
 
-  <div class="consoles">
-    <article class="console">
+  <div class="rows">
+    <article class="row">
+      <p class="num">01</p>
       <img src="assets/ps1.jpg" alt="PlayStation (PS1) artwork">
-      <div class="console-body">
-        <p class="era">1994 · CD-ROM / Memory Card</p>
-        <h3>PlayStation 1 <span>PSX / PSone</span></h3>
-        <ul>
-          <li><strong>ODEs &amp; flashcarts:</strong> xStation, PSIO, MemCard PRO</li>
-          <li><strong>Softmods:</strong> Unirom / FreePSXBoot</li>
-          <li><strong>Formats:</strong> multi-track <code>.bin/.cue</code> → single-file <code>.chd</code></li>
-          <li><strong>Best emulator:</strong> DuckStation</li>
-        </ul>
-        <p class="links"><a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS1.md">Full PS1 guide →</a>
-        · <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PS1">Wiki: PS1</a></p>
+      <div class="row-text">
+        <h3>PlayStation <span class="jp">プレイステーション</span></h3>
+        <p class="meta">1994 · CD-ROM / Memory Card · PSX / PSone</p>
+        <p>ODEs and flashcarts (xStation, PSIO, MemCard PRO), Unirom softmod,
+        CHD disc compression. Best emulator: DuckStation.</p>
       </div>
+      <p class="row-links">
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS1.md">Guide ↗</a>
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PS1">Wiki</a>
+      </p>
     </article>
 
-    <article class="console">
+    <article class="row">
+      <p class="num">02</p>
       <img src="assets/ps2.jpg" alt="PlayStation 2 artwork">
-      <div class="console-body">
-        <p class="era">2000 · DVD / CD / HDD</p>
-        <h3>PlayStation 2 <span>PS2</span></h3>
-        <ul>
-          <li><strong>Softmods &amp; booting:</strong> FreeMcBoot (FMCB), FunTuna / Fortuna, FreeHDBoot</li>
-          <li><strong>Game loading:</strong> OPL over SATA HDD/SSD, SMB, or MX4SIO SD</li>
-          <li><strong>Display:</strong> component, RGB SCART, OSSC/RetroTINK, GSM modes</li>
-          <li><strong>Best emulator:</strong> PCSX2</li>
-        </ul>
-        <p class="links"><a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS2.md">Full PS2 guide →</a>
-        · <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PS2">Wiki: PS2</a></p>
+      <div class="row-text">
+        <h3>PlayStation 2 <span class="jp">プレイステーション2</span></h3>
+        <p class="meta">2000 · DVD / CD / HDD</p>
+        <p>FreeMcBoot and OPL loading from HDD/SSD, SMB, or MX4SIO SD.
+        Display output via component, RGB SCART, and scalers. Emulators: PCSX2, RetroArch, Play!.</p>
       </div>
+      <p class="row-links">
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS2.md">Guide ↗</a>
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PS2">Wiki</a>
+      </p>
     </article>
 
-    <article class="console">
+    <article class="row">
+      <p class="num">03</p>
       <img src="assets/ps3.jpg" alt="PlayStation 3 artwork">
-      <div class="console-body">
-        <p class="era">2006 · Blu-ray / SATA</p>
-        <h3>PlayStation 3 <span>PS3</span></h3>
-        <ul>
-          <li><strong>Firmware paths:</strong> CFW (Evilnat) vs. PS3HEN, by model</li>
-          <li><strong>System tools:</strong> webMAN MOD, multiMAN, IRISMAN, fan curves</li>
-          <li><strong>Maintenance:</strong> NEC/TOKIN &amp; thermal paste notes</li>
-          <li><strong>Best emulator:</strong> RPCS3</li>
-        </ul>
-        <p class="links"><a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS3.md">Full PS3 guide →</a>
-        · <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PS3">Wiki: PS3</a></p>
+      <div class="row-text">
+        <h3>PlayStation 3 <span class="jp">プレイステーション3</span></h3>
+        <p class="meta">2006 · Blu-ray / SATA</p>
+        <p>CFW (Evilnat) vs. PS3HEN by model, webMAN MOD, fan curves, and thermal
+        maintenance. Best emulator: RPCS3.</p>
       </div>
+      <p class="row-links">
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PS3.md">Guide ↗</a>
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PS3">Wiki</a>
+      </p>
     </article>
 
-    <article class="console">
+    <article class="row">
+      <p class="num">04</p>
       <img src="assets/psp.jpg" alt="PlayStation Portable artwork">
-      <div class="console-body">
-        <p class="era">2004 · UMD / Memory Stick</p>
-        <h3>PlayStation Portable <span>PSP</span></h3>
-        <ul>
-          <li><strong>Custom firmware:</strong> ARK-4 / PRO CFW, cIPL &amp; Infinity</li>
-          <li><strong>Storage:</strong> Memory Stick PRO Duo microSD adapters</li>
-          <li><strong>Workflows:</strong> UMD dumping, ISO/CSO/CHD libraries</li>
-          <li><strong>Best emulator:</strong> PPSSPP</li>
-        </ul>
-        <p class="links"><a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSP.md">Full PSP guide →</a>
-        · <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PSP">Wiki: PSP</a></p>
+      <div class="row-text">
+        <h3>PlayStation Portable <span class="jp">PSP</span></h3>
+        <p class="meta">2004 · UMD / Memory Stick</p>
+        <p>ARK-4 / PRO custom firmware, microSD adapters for Memory Stick PRO Duo,
+        UMD dumping and managed libraries. Best emulator: PPSSPP.</p>
       </div>
+      <p class="row-links">
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSP.md">Guide ↗</a>
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PSP">Wiki</a>
+      </p>
     </article>
 
-    <article class="console">
+    <article class="row">
+      <p class="num">05</p>
       <img src="assets/psv.jpg" alt="PlayStation Vita artwork">
-      <div class="console-body">
-        <p class="era">2011 · Vita Card / Proprietary</p>
-        <h3>PlayStation Vita <span>PS Vita</span></h3>
-        <ul>
-          <li><strong>Homebrew:</strong> HENkaku / Ensō, VitaShell, PKGj</li>
-          <li><strong>Storage:</strong> SD2Vita microSD conversion</li>
-          <li><strong>Backwards:</strong> Adrenaline for native PSP/PS1</li>
-          <li><strong>Best emulator:</strong> Vita3K</li>
-        </ul>
-        <p class="links"><a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSV.md">Full PS Vita guide →</a>
-        · <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PSV">Wiki: PS Vita</a></p>
+      <div class="row-text">
+        <h3>PlayStation Vita <span class="jp">PS Vita</span></h3>
+        <p class="meta">2011 · Vita Card / Proprietary</p>
+        <p>HENkaku / Ensō homebrew, SD2Vita storage, Adrenaline for native PSP/PS1.
+        Best emulator: Vita3K.</p>
       </div>
+      <p class="row-links">
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/blob/main/PSV.md">Guide ↗</a>
+        <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki/PSV">Wiki</a>
+      </p>
     </article>
   </div>
 </section>
 
-<section id="stack" class="container">
-  <h2>Emulation &amp; preservation stack</h2>
-  <div class="features">
-    <article><h3>💾 Formats that last</h3>
+<section id="preservation" class="container">
+  <p class="label"><span>03</span> Preservation</p>
+  <h2>Emulation &amp; preservation</h2>
+  <div class="notes">
+    <article>
+      <h3><span class="jp">形式</span> Formats</h3>
       <p>CHD for archived discs, clean library structures per system, and
-      conversions that keep audio and data intact.</p></article>
-    <article><h3>🛠 Real hardware, modern storage</h3>
-      <p>ODEs, flashcarts, and softmods that boot and load games from
-      SD/SSD instead of dying optical drives.</p></article>
-    <article><h3>📺 Displays</h3>
-      <p>CRT &amp; scaler setup, component and RGB SCART, OSSC/RetroTINK
-      profiles, and GSM resolution forcing.</p></article>
-    <article><h3>🔧 Firmware/BIOS, explained</h3>
-      <p>What a BIOS actually is, regional files and checksums, CFW vs.
-      HEN trade-offs, and recommended configurations per console.</p></article>
-    <article><h3>❤️ Preservation matters</h3>
-      <p>Dumping, verifying, and organizing your own legally-owned media
-      so the libraries outlive the hardware.</p></article>
-    <article><h3>🎮 Emulators, compared</h3>
-      <p>Best overall, best accuracy, and best performance picks — from
-      DuckStation and PCSX2 to RPCS3, PPSSPP, and Vita3K.</p>
+      conversions that keep audio and data intact.</p>
+    </article>
+    <article>
+      <h3><span class="jp">実機</span> Real hardware</h3>
+      <p>ODEs, flashcarts, and softmods that load games from SD/SSD instead
+      of aging optical drives.</p>
+    </article>
+    <article>
+      <h3><span class="jp">表示</span> Displays</h3>
+      <p>CRT and scaler setup, component and RGB SCART, OSSC/RetroTINK
+      profiles, and GSM resolution forcing.</p>
+    </article>
+    <article>
+      <h3><span class="jp">基本</span> Firmware &amp; BIOS</h3>
+      <p>What a BIOS is, regional files and checksums, CFW vs. HEN trade-offs,
+      and recommended configurations per console.</p>
+    </article>
+    <article>
+      <h3><span class="jp">保存</span> Preservation</h3>
+      <p>Dumping, verifying, and organizing your own legally-owned media so the
+      libraries outlive the hardware.</p>
+    </article>
+    <article>
+      <h3><span class="jp">模倣</span> Emulators</h3>
+      <p>Best overall, accuracy, and performance picks — DuckStation, PCSX2,
+      RPCS3, PPSSPP, and Vita3K.</p>
     </article>
   </div>
-  <p class="note">Start in the <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki">wiki</a>,
-  or jump straight into a full guide above. Legal note: PSL documents preservation of media
-  you own — see the <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte#legal--disclaimer">disclaimer</a>
-  in the README.</p>
+  <p class="note">Begin in the <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki">wiki</a>,
+  or open a guide above. PSL documents preservation of media you own — see the
+  <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte#legal--disclaimer">disclaimer</a> in the README.</p>
 </section>
 </main>
 
 <footer>
-  <img class="footer-art" src="assets/banner.jpg" alt="PumpkinSpiceLatte banner">
   <div class="container foot">
-    <p class="foot-big">KEEP THE LEGACY ALIVE. 🎃🍂</p>
+    <p class="foot-jp">パンプキンスパイスラテ</p>
     <nav>
-      <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte">GitHub</a> ·
-      <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki">Wiki</a> ·
-      <a href="https://www.youtube.com/@frozennorthproductions">YouTube</a> ·
+      <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte">GitHub</a>
+      <a href="https://github.com/bAN0NYM0US/PumpkinSpiceLatte/wiki">Wiki</a>
+      <a href="https://www.youtube.com/@frozennorthproductions">YouTube</a>
       <a href="https://discord.gg/nW6XkHmd3W">Discord</a>
     </nav>
-    <p class="fine">PumpkinSpiceLatte is an independent documentation project and is not
-    affiliated with Sony Interactive Entertainment. PlayStation is a trademark of Sony.
-    Preserve media you own; respect applicable law.</p>
+    <p class="fine">An independent documentation project, not affiliated with Sony
+    Interactive Entertainment. PlayStation is a trademark of Sony. Preserve media you own;
+    respect applicable law.</p>
   </div>
 </footer>
 </body>
